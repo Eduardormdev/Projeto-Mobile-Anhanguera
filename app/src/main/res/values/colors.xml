@@ -1,0 +1,8 @@
+<resources>
+    <color name="red_500">#FF0000</color>
+    <color name="red_700">#B71C1C</color>
+    <color name="yellow_500">#FFD700</color>
+    <color name="yellow_700">#FFA000</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
